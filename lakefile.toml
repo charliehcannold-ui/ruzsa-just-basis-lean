@@ -1,6 +1,6 @@
 name = "RuzsaJustBasis"
 version = "0.1.0"
-defaultTargets = ["Erdos1192"]
+defaultTargets = ["Erdos1192", "RuzsaChallenge", "RuzsaSolution"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -13,3 +13,9 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Erdos1192"
+
+[[lean_lib]]
+name = "RuzsaChallenge"
+
+[[lean_lib]]
+name = "RuzsaSolution"

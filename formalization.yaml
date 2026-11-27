@@ -1,0 +1,87 @@
+version: v0.4
+
+project:
+  name: "Ruzsa's just-basis theorem (Erdős Problem #1192, case r = 2)"
+  description: >-
+    A complete Lean 4 / Mathlib proof of Ruzsa's 1990 theorem: there is an asymptotic
+    additive basis A of order 2 of the natural numbers whose representation function is
+    bounded in mean square, that is, every large n is a sum of two elements of A, and the
+    number f(n) of ordered representations satisfies sum_{n <= x} f(n)^2 = O(x). This is the
+    case r = 2 of Erdős Problem #1192, which asks the same question for every order r and is
+    open for r >= 3. The statement is the formal-conjectures statement
+    erdos_1192.variants.ruzsa, copied verbatim. The proof is not Ruzsa's. Three parabolas
+    {(x,x^2)}, {(x,-x^2)} and {(x,(2v-1)x^2)} (v a quadratic non-residue) form a basis of order
+    2 of (Z/p)^2 with additive energy at most 333 p^2. This is lifted to Z/(2p)^2 by a base-2p
+    digit gadget with carry bits, and then to N by placing one block at each of a sequence of
+    geometrically growing scales (primes from Bertrand's postulate). The scales are glued
+    together by a Minkowski inequality for r-fold additive energies, proved by Fourier
+    analysis on Z/N. The development also proves, for every r, that Erdős #1192 at order r is
+    equivalent to the existence of bases of every cyclic group Z/m with r-fold energy at most
+    C m.
+  authors:
+    - "Charlie Cannold"
+  responsible_maintainers:
+    - "Charlie Cannold"
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.NT, math.CO]
+  msc2020: [11B13, 11B34]
+
+sources:
+  - title: "A just basis"
+    type: paper
+    authors: ["Imre Z. Ruzsa"]
+    identifier: "Monatshefte für Mathematik 109 (1990), 145-151"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: >-
+      The formalized theorem is Ruzsa's. The proof here is a different construction (three
+      parabolas over F_p plus a digit lift), not a formalization of Ruzsa's argument, which
+      was not consulted.
+  - title: "Erdős Problem #1192"
+    type: web discussion
+    identifier: "https://www.erdosproblems.com/1192"
+    relationship: background
+    contributors:
+      - name: "Paul Erdős"
+        role: "problem-proposer"
+  - title: "A survey of problems in combinatorial number theory"
+    type: paper
+    authors: ["Paul Erdős"]
+    identifier: "Annals of Discrete Mathematics 6 (1980), 89-115"
+    relationship: background
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1192.lean"
+    relationship: other
+    note: >-
+      Source of the statement and of the definition f_r (Apache-2.0), where
+      erdos_1192.variants.ruzsa is stated without proof. This repository supplies a proof
+      of exactly that statement.
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: "Anthropic Claude (Claude Code, including cloud agent sessions)"
+      notes: >-
+        AI agents wrote the informal reductions and most of the Lean development
+        (energy identities, Minkowski inequality, lifting lemmas, digit gadget), working from
+        written blueprints. Claude found the three-parabola construction and wrote the final
+        finite-field file (Ruzsa.lean) and the Challenge/Solution wrapper. The human
+        maintainer directed the work and chose the problem, and is responsible for the
+        submission.
+
+review:
+  status: agent-reviewed
+  reviewers: ["Anthropic Claude (separate reviewing session)"]
+  notes: >-
+    The informal arguments were checked line by line by a separate Claude session, and the
+    three-parabola construction was checked numerically for all primes 5 <= p <= 199. No
+    human mathematician has reviewed the proof. Correctness rests on the Lean kernel check;
+    #print axioms Erdos1192.ruzsa gives [propext, Classical.choice, Quot.sound].
+
+scope:
+  notes: >-
+    Only the case r = 2 is proved. Erdős #1192 for r >= 3 remains open and is not claimed.
+    The constants are explicit but large; no attempt was made to optimise them.

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "RuzsaChallenge",
+  "solution_module": "RuzsaSolution",
+  "theorem_names": ["Erdos1192.ruzsa_just_basis"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
