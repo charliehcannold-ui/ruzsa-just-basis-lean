@@ -10,7 +10,7 @@ jobs:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: 046554302064b2c83c2b924bea6db87fc5900c68
-      request_id: ruzsapref001
+      request_id: ruzsapref002
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
