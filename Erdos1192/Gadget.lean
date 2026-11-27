@@ -8,7 +8,7 @@ public import Erdos1192.Digits
 /-!
 # From bases of `F_p^d` to bases of `ℤ_M`, `M = (2p)^d` (the carry-bit gadget)
 
-Formalisation of the single-scale gadget of Prop. U in `notes/probabilistic/lifting.md`.
+The single-scale carry-bit gadget.
 For `A ⊆ G = (ZMod p)^d` put `B = 2p`, `M = B^d`, and
 
   `φ(a, e) = ∑_j (ã_j + p e_j) B^j`,  `a ∈ A`, `e ∈ {0,1}^d`,  `gadget A = {φ(a,e) mod M}`.

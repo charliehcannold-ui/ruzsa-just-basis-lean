@@ -5,7 +5,7 @@ public import Erdos1192.Lift
 @[expose] public section
 
 /-!
-# Descent: a set in ℕ gives mean-square bases of every `ℤ_m` (Prop. D, probabilistic branch)
+# Descent: a set in ℕ gives mean-square bases of every `ℤ_m` (Prop. D)
 
 `descent`: if `A ⊆ ℕ` satisfies both conditions of Erdős #1192 at `r ≥ 1`, then there is `C`
 such that every `ℤ_m` (`m ≥ 1`) has an order-`r` basis `B` with `E_r^{ℤ_m}(B) ≤ C m`

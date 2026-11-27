@@ -5,7 +5,7 @@ public import Erdos1192.Gadget
 @[expose] public section
 
 /-!
-# Lifting from `F_p^d` to ℕ (Prop. U of `notes/probabilistic/lifting.md`)
+# Lifting from `F_p^d` to ℕ
 
 `erdos_at_of_fp`: fix `r ≥ 1`, `d ≥ 1`. If for all primes `p ≥ p₀` there is a basis `A ⊆ F_p^d`
 of order `r` with `E_r(A) ≤ C p^d`, then the conclusion of Erdős #1192 holds at `r`.

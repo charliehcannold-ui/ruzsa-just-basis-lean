@@ -11,7 +11,7 @@ For `D : Fin d → ℕ` let `bval B D = ∑_j D_j B^j` (digits are allowed to ex
 
 * `exists_digits`: every `x < B^d` is `bval B D` with all `D_j < B`.
 * `bval_add_le`: if `D_j + r ≤ r B` for all `j` then `bval B D + r ≤ r B^d`.
-* `card_bval_eq_le` (Lemma R of `notes/probabilistic/lifting.md`): at most `r^d` vectors
+* `card_bval_eq_le` (Lemma R): at most `r^d` vectors
   `D ∈ [0, rB)^d` have `bval B D = N`.
 -/
 

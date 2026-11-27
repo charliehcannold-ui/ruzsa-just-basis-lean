@@ -7,8 +7,8 @@ public import Erdos1192.Minkowski
 /-!
 # The lifting lemma: mean-square bases of `ℤ_m` ⇒ the conclusion of Erdős #1192
 
-Formalisation of `notes/algebraic/lifting-lemma.md` (algebraic branch). Essentially the same
-statement is Prop. U of `notes/probabilistic/lifting.md`, specialised to cyclic groups.
+The lifting lemma from cyclic groups to ℕ.
+statement is Prop. U, specialised to cyclic groups.
 
 For `B ⊆ ℤ_m` and `L ≥ 1` let `block m B L = {b̃ + m j : b ∈ B, 1 ≤ j ≤ L}`, where
 `b̃ = b.val ∈ [0, m)`.
