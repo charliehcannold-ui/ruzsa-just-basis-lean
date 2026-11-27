@@ -8,7 +8,7 @@ public import Erdos1192.Minkowski
 # The lifting lemma: mean-square bases of `ℤ_m` ⇒ the conclusion of Erdős #1192
 
 The lifting lemma from cyclic groups to ℕ.
-statement is Prop. U, specialised to cyclic groups.
+(The `F_p^d` version is in `LiftFp.lean`.)
 
 For `B ⊆ ℤ_m` and `L ≥ 1` let `block m B L = {b̃ + m j : b ∈ B, 1 ≤ j ≤ L}`, where
 `b̃ = b.val ∈ [0, m)`.
